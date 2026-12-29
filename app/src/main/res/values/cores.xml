@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#FFFFFF</color>
+    <color name="texto">#1C1B1A</color>
+    <color name="texto_fraco">#55514D</color>
+    <color name="perigo">#B3261E</color>
+    <color name="atencao">#8A5000</color>
+    <color name="seguro">#1B6B3A</color>
+    <color name="botao">#1F4E79</color>
+    <color name="painel">#F3F0EC</color>
+    <color name="branco">#FFFFFF</color>
+</resources>

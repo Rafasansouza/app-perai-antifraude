@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_nome">Peraí</string>
+    <string name="conferir_no_perai">Conferir no Peraí</string>
+    <string name="subtitulo">Avisa quando uma mensagem do WhatsApp parece golpe.</string>
+    <string name="estado_ligado">Proteção ligada</string>
+    <string name="estado_sem_aviso">O Peraí não consegue avisar você</string>
+    <string name="estado_desligado">Proteção desligada</string>
+    <string name="ativar">Ligar a proteção</string>
+    <string name="testar">Ver um alerta de teste</string>
+    <string name="conferir_titulo">Na dúvida, confira antes de pagar</string>
+    <string name="campo_dica">Cole aqui a mensagem, o boleto ou a chave Pix</string>
+    <string name="colar">Colar e conferir</string>
+    <string name="conferir">Conferir</string>
+    <string name="privacidade">Este aplicativo não tem acesso à internet. Nada do que você recebe sai do seu celular.</string>
+    <string name="canal_nome">Alertas de golpe</string>
+    <string name="canal_descricao">Aviso quando uma mensagem parece golpe</string>
+    <string name="alerta_alto">Peraí! Isso parece golpe</string>
+    <string name="alerta_atencao">Cuidado com esta mensagem</string>
+    <string name="alerta_texto">Mensagem de %1$s.\n%2$s</string>
+    <string name="mensagem_de">Mensagem de %1$s</string>
+    <string name="o_que_fazer">O que fazer</string>
+    <string name="por_que">Por que estou avisando</string>
+    <string name="ligar">Abrir o telefone para ligar</string>
+    <string name="entendi">Entendi</string>
+    <string name="nome_de_teste">+55 11 90000-0000 (teste)</string>
+    <string name="mensagem_de_teste">Oi mãe, troquei de número, me faz um Pix urgente</string>
+</resources>

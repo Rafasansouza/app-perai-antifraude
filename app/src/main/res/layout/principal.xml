@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView style="@style/Texto" android:text="@string/app_nome" android:textSize="36sp" android:textStyle="bold" />
+        <TextView style="@style/Texto" android:text="@string/subtitulo" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/painel"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView android:id="@+id/estado" style="@style/Texto" android:accessibilityLiveRegion="polite" android:textSize="24sp" android:textStyle="bold" />
+            <Button android:id="@+id/ativar" style="@style/Botao" android:text="@string/ativar" />
+            <Button android:id="@+id/testar" style="@style/Botao" android:text="@string/testar" />
+        </LinearLayout>
+
+        <TextView style="@style/Texto" android:layout_marginTop="32dp" android:labelFor="@+id/campo" android:text="@string/conferir_titulo" android:textSize="24sp" android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/campo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/campo"
+            android:gravity="top"
+            android:hint="@string/campo_dica"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine|textNoSuggestions"
+            android:maxLines="8"
+            android:minLines="3"
+            android:padding="16dp"
+            android:textColor="@color/texto"
+            android:textColorHint="@color/texto_fraco"
+            android:textSize="20sp" />
+
+        <Button android:id="@+id/conferir" style="@style/Botao" android:text="@string/conferir" />
+        <Button android:id="@+id/colar" style="@style/Botao.Claro" android:text="@string/colar" />
+
+        <LinearLayout
+            android:id="@+id/resultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:accessibilityLiveRegion="assertive"
+            android:background="@drawable/painel"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:visibility="gone">
+
+            <TextView android:id="@+id/resultado_titulo" style="@style/Texto" android:textSize="24sp" android:textStyle="bold" />
+            <TextView android:id="@+id/resultado_linhas" style="@style/Texto" android:layout_marginTop="12dp" android:textIsSelectable="true" />
+        </LinearLayout>
+
+        <TextView style="@style/Texto" android:layout_marginTop="32dp" android:text="@string/privacidade" android:textColor="@color/texto_fraco" android:textSize="18sp" />
+    </LinearLayout>
+</ScrollView>

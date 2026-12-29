@@ -1,0 +1,10 @@
+[versions]
+android-gradle = "8.13.0"
+kotlin = "2.2.20"
+android-compile = "36"
+android-min = "26"
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "android-gradle" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
